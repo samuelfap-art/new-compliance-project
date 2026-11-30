@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Document xmlns="urn:iso:std:iso:20022:tech:xsd:pacs.008.001.08" xmlns:xsi="http://w3.org">
+    <FIToFICstmrCdtTrf>
+        <GrpHdr>
+            <MsgId>REF20261130001</MsgId>
+            <CreDtTm>2026-11-30T20:20:00Z</CreDtTm>
+            <NbOfTxs>1</NbOfTxs>
+            <SttlmInf>
+                <SttlmMtd>CLRG</SttlmMtd>
+            </SttlmInf>
+        </GrpHdr>
+        <CdtTrfTxInf>
+            <PmtId>
+                <InstrId>REF20261130001</InstrId>
+                <EndToEndId>REF20261130001</EndToEndId>
+                <TxId>REF20261130001</TxId>
+            </PmtId>
+            <IntrBkSttlmAmt Ccy="EUR">15000.00</IntrBkSttlmAmt>
+            <IntrBkSttlmDt>2026-11-30</IntrBkSttlmDt>
+            <ChrgBr>SHAR</ChrgBr>
+            <Dbtr>
+                <Nm>JOAO SILVA COMERCIO LDA</Nm>
+                <PstlAdr>
+                    <StrtNm>RUA DE SANTA CATARINA</StrtNm>
+                    <BldgNb>100</BldgNb>
+                    <PstCd>4000-442</PstCd>
+                    <TwnNm>PORTO</TwnNm>
+                    <Ctry>PT</Ctry>
+                </PstlAdr>
+            </Dbtr>
+            <DbtrAcct>
+                <Id>
+                    <IBAN>PT50003300004512345678901</IBAN>
+                </Id>
+            </DbtrAcct>
+            <DbtrAgt>
+                <FinInstnId>
+                    <BICFI>BCOMPTPLXXX</BICFI>
+                </FinInstnId>
+            </DbtrAgt>
+            <CdtrAgt>
+                <FinInstnId>
+                    <BICFI>DEUTDEFFXXX</BICFI>
+                </FinInstnId>
+            </CdtrAgt>
+            <Cdtr>
+                <Nm>IVAN PETROV</Nm>
+                <PstlAdr>
+                    <StrtNm>BERLINER STRASSE</StrtNm>
+                    <BldgNb>45</BldgNb>
+                    <PstCd>10115</PstCd>
+                    <TwnNm>BERLIN</TwnNm>
+                    <Ctry>DE</Ctry>
+                </PstlAdr>
+            </Cdtr>
+            <CdtrAcct>
+                <Id>
+                    <IBAN>DE89370400440532013000</IBAN>
+                </Id>
+            </CdtrAcct>
+            <RmtInf>
+                <Ustrd>PAGAMENTO FATURA INV-2026-89</Ustrd>
+            </RmtInf>
+        </CdtTrfTxInf>
+    </FIToFICstmrCdtTrf>
+</Document>
