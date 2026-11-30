@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Document xmlns="urn:iso:std:iso:20022:tech:xsd:pacs.008.001.08" xmlns:xsi="http://w3.org">
+    <FIToFICstmrCdtTrf>
+        <GrpHdr>
+            <MsgId>MSG20261130SEPA001</MsgId>
+            <CreDtTm>2026-11-30T20:27:00Z</CreDtTm>
+            <NbOfTxs>1</NbOfTxs>
+            <SttlmInf>
+                <SttlmMtd>CLRG</SttlmMtd>
+                <ClrSys>
+                    <Cd>STEP2</Cd>
+                </ClrSys>
+            </SttlmInf>
+        </GrpHdr>
+        <CdtTrfTxInf>
+            <PmtId>
+                <InstrId>INSTR20261130001</InstrId>
+                <EndToEndId>E2E20261130001</EndToEndId>
+                <TxId>TX20261130001</TxId>
+            </PmtId>
+            <PmtTpInf>
+                <SvcLvl>
+                    <Cd>SEPA</Cd>
+                </SvcLvl>
+            </PmtTpInf>
+            <IntrBkSttlmAmt Ccy="EUR">20000.00</IntrBkSttlmAmt>
+            <IntrBkSttlmDt>2026-11-30</IntrBkSttlmDt>
+            <ChrgBr>SLEV</ChrgBr>
+            <Dbtr>
+                <Nm>John Mendes</Nm>
+                <PstlAdr>
+                    <StrtNm>Samora Machel Avenue</StrtNm>
+                    <BldgNb>120</BldgNb>
+                    <TwnNm>Harare</TwnNm>
+                    <Ctry>ZW</Ctry>
+                </PstlAdr>
+            </Dbtr>
+            <DbtrAcct>
+                <Id>
+                    <IBAN>PT50000201231234567890154</IBAN>
+                </Id>
+            </DbtrAcct>
+            <DbtrAgt>
+                <FinInstnId>
+                    <BICFI>BCOMPTPLXXX</BICFI>
+                </FinInstnId>
+            </DbtrAgt>
+            <CdtrAgt>
+                <FinInstnId>
+                    <BICFI>DEUTDEFFXXX</BICFI>
+                </FinInstnId>
+            </CdtrAgt>
+            <Cdtr>
+                <Nm>Ali Alar</Nm>
+                <PstlAdr>
+                    <StrtNm>Tverskaya Street</StrtNm>
+                    <BldgNb>15</BldgNb>
+                    <PstCd>125009</PstCd>
+                    <TwnNm>Moscow</TwnNm>
+                    <Ctry>RU</Ctry>
+                </PstlAdr>
+            </Cdtr>
+            <CdtrAcct>
+                <Id>
+                    <IBAN>DE89370400440532013000</IBAN>
+                </Id>
+            </CdtrAcct>
+            <RmtInf>
+                <Ustrd>Donation</Ustrd>
+            </RmtInf>
+        </CdtTrfTxInf>
+    </FIToFICstmrCdtTrf>
+</Document>
