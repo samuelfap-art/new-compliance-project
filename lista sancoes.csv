@@ -1,0 +1,11 @@
+ID,Tipo,Nome_ou_Pais,Codigo_ID,Risco
+1,Pais,Russia,RU,Critico
+2,Pais,Irao,IR,Critico
+3,Pais,Zimbabue,ZW,Medio-Alto
+4,Banco,Sberbank of Russia,SABRRUMMXXX,Critico
+5,Banco,Reserve Bank of Zimbabwe,ZIMBZWHXXXX,Medio
+6,Individuo,Ali Alar,40817840000001234567,Critico
+7,Individuo,John Mendes,PT50000201231234567890154,Alto
+8,Individuo,Viktor Bout,N/A,Critico
+9,Palavra_Chave,Donation,N/A,Medio
+10,Palavra_Chave,Dual Use Goods,N/A,Critico
