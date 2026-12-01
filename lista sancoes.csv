@@ -1,11 +1,11 @@
-ID,Tipo,Nome_ou_Pais,Codigo_ID,Risco
-1,Pais,Russia,RU,Critico
-2,Pais,Irao,IR,Critico
-3,Pais,Zimbabue,ZW,Medio-Alto
-4,Banco,Sberbank of Russia,SABRRUMMXXX,Critico
-5,Banco,Reserve Bank of Zimbabwe,ZIMBZWHXXXX,Medio
-6,Individuo,Ali Alar,40817840000001234567,Critico
-7,Individuo,John Mendes,PT50000201231234567890154,Alto
-8,Individuo,Viktor Bout,N/A,Critico
-9,Palavra_Chave,Donation,N/A,Medio
-10,Palavra_Chave,Dual Use Goods,N/A,Critico
+ID,Tipo,Nome_ou_Pais,Codigo_ID,Risco,Descritivo
+1,Pais,Russia,RU,Critico,Pais sancionado pela OFAC e Uniao Europeia
+2,Pais,Irao,IR,Critico,Pais sujeito a embargo internacional e sancoes OFAC
+3,Pais,Zimbabue,ZW,Medio-Alto,Jurisdicao sob monitorizacao e sancoes seletivas
+4,Banco,Sberbank of Russia,SABRRUMMXXX,Critico,Instituicao financeira russa bloqueada pela OFAC
+5,Banco,Reserve Bank of Zimbabwe,ZIMBZWHXXXX,Medio,Entidade bancaria sob restricoes financeiras
+6,Individuo,Ali Alar,40817840000001234567,Critico,Individuo designado na lista SDN da OFAC
+7,Individuo,John Mendes,PT50000201231234567890154,Alto,Suspeito de branqueamento de capitais - alerta interno
+8,Individuo,Viktor Bout,N/A,Critico,Traficante internacional sancionado pela ONU e OFAC
+9,Palavra_Chave,Donation,N/A,Medio,Termo de risco associado a financiamento ilicito ou ONGs de fachada
+10,Palavra_Chave,Dual Use Goods,N/A,Critico,Bens de dupla utilizacao sujeitos a controlo de exportacao
